@@ -16,8 +16,11 @@ Modely bežia na vzdialenom serveri v Google Colabe. Lokálna aplikácia komunik
 
 # Výsledky experimentov
 Model              	      Accuracy	ROC AUC
+
 DF Arena 1B	              87,70 %	  94,84 %
+
 Bgeorge / wav2vec2	      54,00 %	  68,26 %
+
 Vansh180 / wav2vec2	      40,57 %	  25,86 %
 
 
