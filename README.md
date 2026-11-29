@@ -15,13 +15,11 @@ Modely bežia na vzdialenom serveri v Google Colabe. Lokálna aplikácia komunik
 -Prístup k modelom na Hugging Face a dostatočné miesto na ich stiahnutie.
 
 # Výsledky experimentov
-Model              	      Accuracy	ROC AUC
-
-DF Arena 1B	              87,70 %	  94,84 %
-
-Bgeorge / wav2vec2	      54,00 %	  68,26 %
-
-Vansh180 / wav2vec2	      40,57 %	  25,86 %
+| Model | Accuracy | F1-score | ROC AUC |
+|---|---:|---:|---:|
+| DF Arena 1B | 87,70 % | 88,89 % | 94,84 % |
+| Bgeorge (10 s) | 54,00 % | 24,54 % | 68,26 % |
+| Vansh180 (10 s) | 40,57 % | 1,36 % | 25,86 % |
 
 
 DF Arena 1B: Precision 84,51 %, Recall 93,75 %, F1-score 88,89 %, Specificity 81,03 %, Balanced accuracy 87,39 %, približné EER 10,55 %. Výsledky platia pre konkrétne testované dáta a konfigurácie. Hranica 0,36 bola zvolená na rovnakých dátach.
